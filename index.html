@@ -800,14 +800,16 @@
       }
     }
   </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
+<div class="motion-cursor" aria-hidden="true"></div>
 <canvas id="stars"></canvas>
 
 <!-- ── NAV ── -->
 <nav id="nav">
-  <div class="nav-logo">∞ &nbsp;AS</div>
+  <button type="button" class="nav-logo" data-open-domain aria-label="Explore the domain" aria-haspopup="dialog">∞ &nbsp;AS</button>
   <ul class="nav-links" id="navLinks">
     <li><a href="#about" onclick="closeNav()">About</a></li>
     <li><a href="#work" onclick="closeNav()">Work</a></li>
@@ -847,7 +849,7 @@
   <div class="mc-glow"></div>
 
   <p class="mc-kanji">天上天下唯我独尊</p>
-  <h1 class="mc-main">Apoorva</h1>
+  <h1 class="mc-main" aria-label="Apoorva"><span aria-hidden="true">Apoorva</span></h1>
   <p class="mc-en">that which has never existed before</p>
   <p class="mc-name">Apoorva Sooranahalli, PMP</p>
   <div class="mc-tags">
@@ -859,6 +861,14 @@
     <span class="mc-tag">Biotech · Med Device · Health Tech</span>
   </div>
 
+  <div class="hero-paths" aria-label="Choose where to start">
+    <a class="hero-path path-blue" href="#about" data-route="blue">
+      <span class="path-name">How I work</span>
+    </a>
+    <a class="hero-path path-red" href="#work" data-route="red">
+      <span class="path-name">What I’ve shipped</span>
+    </a>
+  </div>
   <div class="scroll-cue">
     <div class="scroll-line"></div>
     <span>Scroll</span>
@@ -932,6 +942,7 @@
       </div>
     </div>
   </div>
+  <a class="path-continue path-blue" href="#build" data-route="blue"><span>Continue to</span> Things I’m Making</a>
 </section>
 
 <hr class="divider" style="margin: 0 auto;">
@@ -939,55 +950,74 @@
 <!-- ━━━━ WORK ━━━━ -->
 <section id="work">
   <div class="work-inner">
+    <div class="convergence" aria-hidden="true"><i></i><i></i></div>
     <div class="reveal">
       <p class="section-label">// 02 · Work</p>
       <h2 class="section-title">The receipts.</h2>
     </div>
 
     <div class="panels reveal">
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">01</span>
-        <p class="p-stat">$6M</p>
-        <p class="p-title">BioMark X9 Launch</p>
-        <p class="p-desc">Directed award-winning qPCR platform launch. $6M revenue in year one. 2022 ISBER Outstanding New Product Award.</p>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">01</span>
+          <span class="p-stat">$6M</span>
+          <span class="p-title">BioMark X9 Launch</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Launch</strong> I directed the launch of the BioMark X9 qPCR platform. It generated $6M in its first year and won the 2022 ISBER Outstanding New Product Award.</p>
+      </article>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">02</span>
+          <span class="p-stat">$9M</span>
+          <span class="p-title">OEM Portfolio Growth</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Partnerships</strong> I ran OEM partnership programs across existing products and new software. The figure is the increase in annual portfolio revenue.</p>
+      </article>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">03</span>
+          <span class="p-stat r">$820K</span>
+          <span class="p-title">DARPA RADx Milestone</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Regulatory milestone</strong> I coordinated cross-functional work with the Mount Sinai School of Medicine team on an FDA Emergency Use Authorization submission. The submission secured the milestone payment.</p>
+      </article>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">04</span>
+          <span class="p-stat">50%</span>
+          <span class="p-title">Complaint Reduction</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Post-launch quality</strong> I led process improvements for newly launched systems. Customer complaints fell by half.</p>
+      </article>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">05</span>
+          <span class="p-stat r">10%</span>
+          <span class="p-title">COGS Reduction</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Manufacturing</strong> I helped move manufacturing in-house. The transition reduced overall product cost of goods sold by 10%.</p>
+      </article>
+      <article class="panel">
+        <button type="button" class="receipt-open" aria-haspopup="dialog">
+          <span class="panel-top-line" aria-hidden="true"></span>
+          <span class="panel-num" aria-hidden="true">06</span>
+          <span class="p-stat">5M+</span>
+          <span class="p-title">Cartridges Produced</span>
+          <span class="receipt-mark" aria-hidden="true">+</span>
+        </button>
+        <p class="receipt-detail" hidden><strong>Production scale</strong> At Cepheid during COVID, I directed tool qualifications and streamlined workflows to help produce more than five million cartridges in a single quarter.</p>
+      </article>
       </div>
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">02</span>
-        <p class="p-stat">$9M</p>
-        <p class="p-title">OEM Portfolio Growth</p>
-        <p class="p-desc">Grew annual OEM portfolio revenue by $9M through partnership programs spanning existing products and new software.</p>
-      </div>
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">03</span>
-        <p class="p-stat r">$820K</p>
-        <p class="p-title">DARPA RADx Milestone</p>
-        <p class="p-desc">Secured $820k milestone payment via FDA EUA submission with cross-functional team including Mount Sinai School of Medicine.</p>
-      </div>
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">04</span>
-        <p class="p-stat">50%</p>
-        <p class="p-title">Complaint Reduction</p>
-        <p class="p-desc">Achieved 50% reduction in customer complaints for newly launched systems through rigorous process improvements.</p>
-      </div>
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">05</span>
-        <p class="p-stat r">10%</p>
-        <p class="p-title">COGS Reduction</p>
-        <p class="p-desc">Reduced overall product COGS by 10% by transitioning manufacturing internally. Supply chain transformation at scale.</p>
-      </div>
-      <div class="panel">
-        <div class="panel-top-line"></div>
-        <span class="panel-num">06</span>
-        <p class="p-stat">5M+</p>
-        <p class="p-title">Cartridges Produced</p>
-        <p class="p-desc">Produced 5M+ cartridges in a single quarter at Cepheid during COVID by directing tool qualifications and streamlining workflows.</p>
-      </div>
-    </div>
 
     <div class="timeline reveal">
       <div class="tl-item">
@@ -1022,6 +1052,7 @@
       </div>
     </div>
   </div>
+  <a class="path-continue path-red" href="#build" data-route="red"><span>Continue to</span> Things I’m Making</a>
 </section>
 
 <hr class="divider">
@@ -1029,19 +1060,19 @@
 <!-- ━━━━ BUILD ━━━━ -->
 <section id="build">
   <div class="build-inner">
+    <div class="convergence builds-convergence" aria-hidden="true"><i></i><i></i></div>
     <p class="section-label reveal">// 03 · Build</p>
     <h2 class="section-title reveal">Things I'm making.</h2>
 
-    <div class="ns-live reveal">
-      <span class="live-dot"></span>
-      COO at DeNovoLabs · Chief System Officer at Xenoria City · building from Chiang Mai, Thailand
-    </div>
-
     <div class="build-grid reveal">
 
-      <div class="proj-card feature">
+      <div class="proj-card feature project-lab">
         <p class="proj-tag">Current Role · Wet-Lab Validation</p>
         <h3 class="proj-name">DeNovoLabs</h3>
+        <a class="project-visual project-visual--lab" href="https://denovolabs.eu/" target="_blank" rel="noopener" data-project="DeNovoLabs">
+          <img src="project-previews/denovolabs.png" alt="DeNovoLabs homepage" width="1200" height="760" loading="lazy">
+          <span class="project-visual-action">Preview homepage</span>
+        </a>
         <p class="proj-lede">Designing enzymes for the chemistry nature never had to solve.</p>
         <p class="proj-desc">
           PFAS are built on carbon–fluorine bonds, among the strongest in organic
@@ -1054,55 +1085,73 @@
         </p>
         <div class="proj-link-row">
           <a href="https://denovolabs.eu/" class="proj-link" target="_blank" rel="noopener">
-            denovolabs.eu &nbsp;→
+            denovolabs.eu 
           </a>
           <a href="https://www.linkedin.com/company/denovolabs/" class="proj-link alt" target="_blank" rel="noopener">
-            Company on LinkedIn &nbsp;→
+            Company on LinkedIn 
           </a>
           <a href="https://x.com/DeNovoLabs" class="proj-link alt" target="_blank" rel="noopener">
-            @DeNovoLabs &nbsp;→
+            @DeNovoLabs 
           </a>
         </div>
       </div>
 
-      <div class="proj-card feature">
+      <div class="proj-card feature project-city">
         <p class="proj-tag">Current Role · Chiang Mai · Nov 2026</p>
         <h3 class="proj-name">Xenoria City</h3>
+        <a class="project-visual project-visual--city" href="https://xenoriacity.com/" target="_blank" rel="noopener" data-project="Xenoria City">
+          <img src="project-previews/xenoria-city.png" alt="Xenoria City homepage" width="1200" height="760" loading="lazy">
+          <span class="project-visual-action">Preview homepage</span>
+        </a>
         <p class="proj-lede">Arrive a stranger. Leave with a city.</p>
         <p class="proj-desc">
-          A one-month pop-up city in Chiang Mai, 1 to 30 November 2026, for founders, builders
-          and remote workers. Muay Thai, lantern festivals, long shared dinners, and a home base
-          at 4Seas in Nimman. I'm a co-founder and its Chief System Officer, which is a big part
-          of why I'm in Chiang Mai now.
+          We turned a month in Chiang Mai into a home base for founders, builders, and remote workers. As co-founder and Chief System Officer, I helped run the November 2026 edition from 4Seas in Nimman.
         </p>
         <a href="https://xenoriacity.com/" class="proj-link" target="_blank" rel="noopener">
-          xenoriacity.com &nbsp;→
+          xenoriacity.com 
         </a>
       </div>
 
-      <div class="proj-card feature">
+      <div class="proj-card feature project-celestial">
+        <p class="proj-tag">Live · Shipping Now</p>
+        <h3 class="proj-name">Celestial Self</h3>
+        <p class="proj-lede">Where in the world does your sky work for you?</p>
+        <a class="project-visual project-visual--celestial" href="https://celestialself.app/" target="_blank" rel="noopener" data-project="Celestial Self">
+          <img src="project-previews/celestial-self.png" alt="Celestial Self homepage" width="1200" height="760" loading="lazy">
+          <span class="project-visual-action">Preview homepage</span>
+        </a>
+        <p class="proj-desc">
+          Celestial Self turns birth details into a Place report that compares cities for love, career, home, and healing using astrocartography. I started building it at Network School during AI Month.
+        </p>
+        <a href="https://celestialself.app/" class="proj-link" target="_blank">
+          Open the App 
+        </a>
+      </div>
+
+      <div class="proj-card project-great-takes">
         <p class="proj-tag">Live · Shipping Now</p>
         <h3 class="proj-name">Great Takes</h3>
+        <a class="project-visual project-visual--takes" href="https://great-takes.up.railway.app/" target="_blank" rel="noopener" data-project="Great Takes">
+          <img src="project-previews/great-takes.png" alt="Great Takes homepage" width="1200" height="760" loading="lazy">
+          <span class="project-visual-action">Preview homepage</span>
+        </a>
         <p class="proj-lede">Every recording has a few takes worth keeping.</p>
         <p class="proj-desc">
-          Feed it a full session and it hands back the moments actually worth posting, plus
-          the reason it picked each one. If a recording only has two good minutes in it, you
-          get two clips, not ten. I built it for cohorts and accelerators sitting on hundreds
-          of hours of session recordings nobody ever opens again. Creators get their first
-          video free.
+          Great Takes pulls shareable clips from long recordings and explains why each moment made the cut. I built it for creators, cohorts, and accelerators with hours of footage to sort through.
         </p>
-        <div class="proj-preview">
-          <div class="stars-mini"></div>
-          <span>great-takes.up.railway.app</span>
-        </div>
         <a href="https://great-takes.up.railway.app/" class="proj-link" target="_blank" rel="noopener">
-          Open Great Takes &nbsp;→
+          Open Great Takes 
         </a>
       </div>
 
       <div class="proj-card">
         <p class="proj-tag">Challenge · 48 Hours · Da Nang</p>
         <h3 class="proj-name">48 Hour Startup</h3>
+        <a class="project-visual project-visual--onsen" href="https://onsen-house-danang-sample-alzxcvbs-projects.vercel.app/" target="_blank" rel="noopener" data-project="48 Hour Startup">
+          <span class="project-visual-label">Da Nang, Vietnam</span>
+          <span class="project-visual-title">A weekend build for a local hotel</span>
+          <span class="project-visual-action">Preview homepage</span>
+        </a>
         <p class="proj-desc">
           Two days to go from nothing to something a stranger will pay for. In the Da Nang
           round we built a site for the owner of a local hotel and coffee shop and sold it
@@ -1111,10 +1160,10 @@
         </p>
         <div class="proj-link-row">
           <a href="https://onsen-house-danang-sample-alzxcvbs-projects.vercel.app/" class="proj-link" target="_blank" rel="noopener">
-            See what we built &nbsp;→
+            See what we built 
           </a>
           <a href="https://48hstartup.com/c/da-nang-vietnam" class="proj-link alt" target="_blank" rel="noopener">
-            The challenge &nbsp;→
+            The challenge 
           </a>
         </div>
       </div>
@@ -1130,29 +1179,12 @@
         </p>
         <div class="proj-link-row">
           <a href="https://www.linkedin.com/in/apoorva-sooranahalli/" class="proj-link" target="_blank" rel="noopener">
-            On LinkedIn &nbsp;→
+            On LinkedIn 
           </a>
           <a href="https://www.instagram.com/aricha.apoorva/" class="proj-link alt" target="_blank" rel="noopener">
-            Stories on Instagram &nbsp;→
+            Stories on Instagram 
           </a>
         </div>
-      </div>
-
-      <div class="proj-card">
-        <p class="proj-tag">Live · First App · Vibe Coded</p>
-        <h3 class="proj-name">Celestial Self</h3>
-        <p class="proj-desc">
-          What the cosmos encoded at your birth, read through four traditions simultaneously.
-          Western, Vedic, Chinese, and Mayan astrology converge on one moment in time.
-          Not a destiny. Four lenses on the same person. Built at Network School during AI Month.
-        </p>
-        <div class="proj-preview">
-          <div class="stars-mini"></div>
-          <span>celestial-self-profile.lovable.app</span>
-        </div>
-        <a href="https://celestial-self-profile.lovable.app/" class="proj-link" target="_blank">
-          Open the App &nbsp;→
-        </a>
       </div>
 
       <div class="proj-card">
@@ -1164,7 +1196,7 @@
           resume tailoring, and outreach drafting, all on autopilot.
           Replaced hours of manual work with a morning brief.
         </p>
-        <a href="#connect" class="proj-link">Ask me about it &nbsp;→</a>
+        <a href="#connect" class="proj-link">Ask me about it </a>
       </div>
     </div>
   </div>
@@ -1186,28 +1218,29 @@
     </p>
 
     <div class="dest-grid reveal">
-      <div class="dest"><span class="dest-flag">🇯🇵</span><p class="dest-name">Japan</p><p class="dest-sub">Tokyo · Kyoto · Osaka · Sapporo · Hakodate · Hiroshima · Yokohama · Enoshima · Hakone · Kobe · Nara</p></div>
-      <div class="dest"><span class="dest-flag">🇨🇳</span><p class="dest-name">China</p><p class="dest-sub">Shanghai · Chengdu · Chongqing · Lanzhou · Beijing</p></div>
-      <div class="dest"><span class="dest-flag">🇰🇷</span><p class="dest-name">South Korea</p><p class="dest-sub">Seoul · Busan · Jeju</p></div>
-      <div class="dest"><span class="dest-flag">🇹🇼</span><p class="dest-name">Taiwan</p><p class="dest-sub">Taipei · Taichung</p></div>
-      <div class="dest"><span class="dest-flag">🇭🇰</span><p class="dest-name">Hong Kong</p><p class="dest-sub"></p></div>
-      <div class="dest"><span class="dest-flag">🇸🇬</span><p class="dest-name">Singapore</p><p class="dest-sub"></p></div>
-      <div class="dest"><span class="dest-flag">🇲🇾</span><p class="dest-name">Malaysia</p><p class="dest-sub">Kuala Lumpur · Forest City</p></div>
-      <div class="dest"><span class="dest-flag">🇻🇳</span><p class="dest-name">Vietnam</p><p class="dest-sub">Hanoi · Ho Chi Minh · Da Nang · Hoi An · Nha Trang</p></div>
-      <div class="dest"><span class="dest-flag">🇹🇭</span><p class="dest-name">Thailand</p><p class="dest-sub">Bangkok · Chiang Mai · Phuket</p></div>
-      <div class="dest"><span class="dest-flag">🇮🇳</span><p class="dest-name">India</p><p class="dest-sub">Karnataka</p></div>
-      <div class="dest"><span class="dest-flag">🇳🇿</span><p class="dest-name">New Zealand</p><p class="dest-sub">Auckland · Rotorua · Hawke's Bay</p></div>
-      <div class="dest"><span class="dest-flag">🇬🇧</span><p class="dest-name">UK</p><p class="dest-sub">London · Oxford</p></div>
-      <div class="dest"><span class="dest-flag">🇪🇸</span><p class="dest-name">Spain</p><p class="dest-sub">Barcelona · Madrid · Valencia · Ibiza</p></div>
-      <div class="dest"><span class="dest-flag">🇵🇹</span><p class="dest-name">Portugal</p><p class="dest-sub">Lisbon</p></div>
-      <div class="dest"><span class="dest-flag">🇧🇪</span><p class="dest-name">Belgium</p><p class="dest-sub">Brussels</p></div>
-      <div class="dest"><span class="dest-flag">🇲🇽</span><p class="dest-name">Mexico</p><p class="dest-sub">Mexico City · Cabo</p></div>
-      <div class="dest"><span class="dest-flag">🇺🇸</span><p class="dest-name">USA</p><p class="dest-sub">SF · Chicago · NY · LA · Miami · Seattle · Boston · Minneapolis · Baltimore · San Diego · NOLA · CO · and more</p></div>
-      <div class="dest"><span class="dest-flag">🇫🇷</span><p class="dest-name">France</p><p class="dest-sub">Paris</p></div>
-      <div class="dest"><span class="dest-flag">🇨🇭</span><p class="dest-name">Switzerland</p><p class="dest-sub">Geneva · Zurich</p></div>
-      <div class="dest"><span class="dest-flag">🇩🇪</span><p class="dest-name">Germany</p><p class="dest-sub">Black Forest</p></div>
-      <div class="dest"><span class="dest-flag">🇱🇺</span><p class="dest-name">Luxembourg</p><p class="dest-sub"></p></div>
-      <div class="dest"><span class="dest-flag">🇨🇦</span><p class="dest-name">Canada</p><p class="dest-sub">Toronto</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/jp.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Japan</p><p class="dest-sub">Tokyo · Kyoto · Osaka · Sapporo · Hakodate · Hiroshima · Yokohama · Enoshima · Hakone · Kobe · Nara</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/cn.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">China</p><p class="dest-sub">Shanghai · Chengdu · Chongqing · Lanzhou · Beijing</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/kr.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">South Korea</p><p class="dest-sub">Seoul · Busan · Jeju</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/tw.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Taiwan</p><p class="dest-sub">Taipei · Taichung</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/hk.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Hong Kong</p><p class="dest-sub"></p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/sg.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Singapore</p><p class="dest-sub"></p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/my.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Malaysia</p><p class="dest-sub">Kuala Lumpur · Forest City</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/id.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Indonesia</p><p class="dest-sub">Batam</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/vn.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Vietnam</p><p class="dest-sub">Hanoi · Ho Chi Minh · Da Nang · Hoi An · Nha Trang</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/th.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Thailand</p><p class="dest-sub">Bangkok · Chiang Mai · Phuket</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/in.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">India</p><p class="dest-sub">Karnataka</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/nz.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">New Zealand</p><p class="dest-sub">Auckland · Rotorua · Hawke's Bay</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/gb.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">UK</p><p class="dest-sub">London · Oxford</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/es.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Spain</p><p class="dest-sub">Barcelona · Madrid · Valencia · Ibiza</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/pt.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Portugal</p><p class="dest-sub">Lisbon</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/be.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Belgium</p><p class="dest-sub">Brussels</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/mx.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Mexico</p><p class="dest-sub">Mexico City · Cabo</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/us.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">USA</p><p class="dest-sub">SF · Chicago · NY · LA · Miami · Seattle · Boston · Minneapolis · Baltimore · San Diego · NOLA · CO · and more</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/fr.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">France</p><p class="dest-sub">Paris</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/ch.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Switzerland</p><p class="dest-sub">Geneva · Zurich</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/de.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Germany</p><p class="dest-sub">Black Forest</p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/lu.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Luxembourg</p><p class="dest-sub"></p></div>
+      <div class="dest"><img class="dest-flag" src="https://flagcdn.com/w80/ca.png" alt="" width="40" height="27" loading="lazy"><p class="dest-name">Canada</p><p class="dest-sub">Toronto</p></div>
     </div>
 
     <!--
@@ -1219,26 +1252,26 @@
         Cell 5 (bottom-far): New Zealand
     -->
     <div class="world-mosaic reveal">
-      <div class="mosaic-cell tall">
+      <button type="button" class="mosaic-cell tall" aria-label="View photo: Hanfu · China" data-note="A portrait in hanfu, a traditional style of Chinese dress.">
         <img src="https://raw.githubusercontent.com/grimmkitty19/personal/main/images/photo2-hanfu.jpg" alt="Hanfu · China" loading="lazy">
-        <div class="mosaic-overlay">Hanfu · China</div>
-      </div>
-      <div class="mosaic-cell">
+        <span class="mosaic-overlay">Hanfu · China</span>
+      </button>
+      <button type="button" class="mosaic-cell" aria-label="View photo: Sensō-ji · Tokyo" data-note="Sensō-ji, the Buddhist temple in Tokyo’s Asakusa neighborhood.">
         <img src="https://raw.githubusercontent.com/grimmkitty19/personal/main/images/photo3-sensoji.jpg" alt="Sensō-ji · Tokyo" loading="lazy">
-        <div class="mosaic-overlay">Sensō-ji · Tokyo</div>
-      </div>
-      <div class="mosaic-cell">
+        <span class="mosaic-overlay">Sensō-ji · Tokyo</span>
+      </button>
+      <button type="button" class="mosaic-cell" aria-label="View photo: Singapore" data-note="A photo from Singapore, one of the stops in my Southeast Asia travels.">
         <img src="https://raw.githubusercontent.com/grimmkitty19/personal/main/images/photo4-singapore.jpg" alt="Singapore" loading="lazy">
-        <div class="mosaic-overlay">Singapore</div>
-      </div>
-      <div class="mosaic-cell">
+        <span class="mosaic-overlay">Singapore</span>
+      </button>
+      <button type="button" class="mosaic-cell" aria-label="View photo: Tiger · Thailand" data-note="A tiger encounter from my time in Thailand.">
         <img src="https://raw.githubusercontent.com/grimmkitty19/personal/main/images/photo5-tiger.jpg" alt="Tiger · Thailand" loading="lazy">
-        <div class="mosaic-overlay">Tiger · Thailand</div>
-      </div>
-      <div class="mosaic-cell">
+        <span class="mosaic-overlay">Tiger · Thailand</span>
+      </button>
+      <button type="button" class="mosaic-cell" aria-label="View photo: New Zealand" data-note="A photo from my travels in New Zealand, which included Auckland, Rotorua, and Hawke’s Bay.">
         <img src="https://raw.githubusercontent.com/grimmkitty19/personal/main/images/photo6-nz.jpg" alt="New Zealand" loading="lazy">
-        <div class="mosaic-overlay">New Zealand</div>
-      </div>
+        <span class="mosaic-overlay">New Zealand</span>
+      </button>
     </div>
   </div>
 </section>
@@ -1253,17 +1286,12 @@
       I'm the executor.<br>Are you the <em>visionary</em>?
     </h2>
     <p class="cc-sub reveal">
-      I build what others can only see in their heads. Cross-functional teams,
-      regulated timelines, complex stakeholder landscapes. I've navigated all of it
-      and have the numbers to prove it. Most of that goes into DeNovoLabs now, and the week
-      around it is deliberately not full. There are three separate reasons to write to me,
-      and I read all of them.
+      I help teams turn ambitious ideas into products they can ship. Get in touch about an operating role, a DeNovoLabs partnership, or a speaking invitation.
     </p>
     <div class="cc-lanes reveal">
 
       <div class="lane">
-        <p class="lane-num">// 01</p>
-        <p class="lane-title b">Hire me for the work</p>
+        <p class="lane-title b">Work with me</p>
         <p class="lane-desc">
           8+ years taking regulated products from the bench to the market. I'm open to a
           full-time seat, and I take on smaller engagements alongside DeNovoLabs.
@@ -1275,13 +1303,12 @@
           <li>Scoped projects: a launch, a submission, an integration</li>
         </ul>
         <a href="mailto:apoorva1901@gmail.com?subject=Working%20together" class="lane-cta">
-          Tell me what you need &nbsp;→
+          Discuss a role or project 
         </a>
       </div>
 
       <div class="lane">
-        <p class="lane-num">// 02</p>
-        <p class="lane-title v">Back DeNovoLabs</p>
+        <p class="lane-title v">Partner with DeNovoLabs</p>
         <p class="lane-desc">
           Enzymes that don't exist in nature, aimed at PFAS first. Computation is done, the
           wet lab is running. Partnerships come through me, and I'd rather talk early than
@@ -1293,22 +1320,21 @@
           <li>Wet-lab partners: expression, assay, analytical chemistry</li>
           <li>Anyone sitting on a PFAS problem of their own</li>
         </ul>
-        <a href="mailto:apoorva1901@gmail.com?subject=DeNovoLabs" class="lane-cta">
-          Start the conversation &nbsp;→
-        </a>
         <p class="lane-sub">
-          Or read the whole thesis at
+          More about the company at
           <a href="https://denovolabs.eu/" target="_blank" rel="noopener">denovolabs.eu</a>.
         </p>
+        <a href="mailto:apoorva1901@gmail.com?subject=DeNovoLabs" class="lane-cta">
+          Discuss a partnership
+        </a>
       </div>
 
       <div class="lane">
-        <p class="lane-num">// 03</p>
-        <p class="lane-title r">Put me on the mic</p>
+        <p class="lane-title r">Invite me to speak</p>
         <p class="lane-desc">
-          I did the work for years and told almost nobody. That's changing. If you run a
-          webinar, a podcast, a panel or a channel and you want someone who has actually
-          shipped the thing, I'll show up prepared.
+          I speak about what it takes to launch regulated products, go from program manager
+          to startup COO, and build with AI as an operator. I’m open to podcasts, panels,
+          and webinars.
         </p>
         <ul class="lane-list">
           <li>Getting a regulated product from lab bench to launch</li>
@@ -1317,7 +1343,7 @@
           <li>Running operations at a deeptech startup from zero</li>
         </ul>
         <a href="mailto:apoorva1901@gmail.com?subject=Webinar%20or%20content" class="lane-cta">
-          Pitch me a topic &nbsp;→
+          Send a speaking invitation 
         </a>
       </div>
     </div>
@@ -1341,7 +1367,7 @@
       <p class="cc-item">The operational discipline to outlast the chaos</p>
     </div>
     <a href="mailto:apoorva1901@gmail.com" class="cc-cta reveal">
-      Let's build something &nbsp;→
+      Email Apoorva 
     </a>
   </div>
 </section>
@@ -1353,35 +1379,10 @@
       <p class="conn-name">Apoorva Sooranahalli</p>
       <p class="conn-sub">天上天下唯我独尊</p>
     </div>
-    <div class="conn-links">
-      <a href="https://www.linkedin.com/in/apoorva-sooranahalli/" class="conn-link" target="_blank">
-        <span class="conn-link-label">LinkedIn</span>
-        apoorva-sooranahalli
-      </a>
-      <a href="https://www.instagram.com/aricha.apoorva/" class="conn-link" target="_blank">
-        <span class="conn-link-label">Instagram</span>
-        @aricha.apoorva
-      </a>
-      <a href="https://denovolabs.eu/" class="conn-link" target="_blank">
-        <span class="conn-link-label">COO</span>
-        DeNovoLabs
-      </a>
-      <a href="https://xenoriacity.com/" class="conn-link" target="_blank">
-        <span class="conn-link-label">Chief System Officer</span>
-        Xenoria City
-      </a>
-      <a href="https://great-takes.up.railway.app/" class="conn-link" target="_blank">
-        <span class="conn-link-label">Building</span>
-        Great Takes
-      </a>
-      <a href="https://celestial-self-profile.lovable.app/" class="conn-link" target="_blank">
-        <span class="conn-link-label">App</span>
-        Celestial Self
-      </a>
-      <a href="mailto:apoorva1901@gmail.com" class="conn-link">
-        <span class="conn-link-label">Email</span>
-        apoorva1901@gmail.com
-      </a>
+    <div class="conn-links" aria-label="Contact and social links">
+      <a href="mailto:apoorva1901@gmail.com" class="conn-link"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email Apoorva</span></a>
+      <a href="https://www.linkedin.com/in/apoorva-sooranahalli/" class="conn-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m0-10h.01M12 17v-7m0 3a2.5 2.5 0 0 1 5 0v4"/></svg><span>LinkedIn</span></a>
+      <a href="https://www.instagram.com/aricha.apoorva/" class="conn-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
     </div>
   </div>
   <div class="footer-bar">
@@ -1435,6 +1436,12 @@ function closeNav() {
     blue: Math.random() > 0.5,
   }));
 
+  const quiet = matchMedia('(prefers-reduced-motion: reduce)');
+  let frame;
+  quiet.addEventListener('change', () => {
+    cancelAnimationFrame(frame);
+    draw();
+  });
   let t = 0;
   function draw() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -1459,7 +1466,7 @@ function closeNav() {
       ctx.fill();
     });
 
-    requestAnimationFrame(draw);
+    if (!quiet.matches) frame = requestAnimationFrame(draw);
   }
   draw();
 })();
@@ -1495,5 +1502,25 @@ function closeNav() {
 })();
 </script>
 
+<dialog class="domain-dialog" aria-labelledby="domain-title">
+  <div class="media-bar"><h2 id="domain-title">Explore the domain</h2><button type="button" class="domain-close">Close</button></div>
+  <div class="domain-paths">
+    <a href="#about"><span>About</span><small>Operator. Explorer. Builder.</small></a>
+    <a href="#work"><span>The Receipts</span><small>What I’ve shipped</small></a>
+    <a href="#build"><span>Things I’m Making</span><small>Projects you can explore</small></a>
+    <a href="#world"><span>World</span><small>Places and photographs</small></a>
+    <a href="#co-create"><span>Collaborate</span><small>Build something together</small></a>
+  </div>
+</dialog>
+<div class="domain-transition" aria-hidden="true"></div>
+<dialog class="media-dialog" aria-labelledby="media-title">
+  <div class="media-bar">
+    <h2 id="media-title"></h2>
+    <button type="button" class="media-close">Close</button>
+  </div>
+  <div class="media-content"></div>
+  <div class="media-actions"></div>
+</dialog>
+<script src="motion.js"></script>
 </body>
 </html>
